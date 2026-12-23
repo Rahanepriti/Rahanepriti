@@ -1,7 +1,7 @@
 
 # 👋 Hi, I'm Priti Rahane
 
-### 🔐 Aspiring SOC Analyst | Splunk | SIEM | Windows Log Analysis | Python
+**### 🔐 Aspiring SOC Analyst | Security Monitoring | Threat Detection | SIEM | Incident Investigation**
 
 I am an aspiring SOC Analyst interested in security monitoring, threat detection, log analysis, and incident investigation.
 
@@ -31,11 +31,22 @@ Python Flask security application demonstrating authentication, authorization, a
 
 [Explore CyberShield Lab](https://github.com/Rahanepriti/CyberShield-Lab)
 
-**3. Darktrace Webhook Alerting**
+**3.Darktrace – Dark Web Threat Monitoring & Security Alerting**
 
-Contributed to webhook-based security alert delivery, HMAC-SHA256 signing, background processing, and retry handling.
+**Cybersecurity Domains:** Threat Intelligence | Dark Web Monitoring | Security Alert Management | Application Security
 
-[Explore Webhook Project](https://github.com/kailasnv/darktrace_user_alerts/tree/webhook_alerting)
+Contributed to a team-based cybersecurity project focused on monitoring dark web threats, identifying potential security exposures, and managing security alerts.
+
+**My Cybersecurity Contributions:**
+- Worked on automated security alerting and high-severity threat notifications.
+- Implemented HMAC-SHA256 signing to help secure webhook communications.
+- Contributed to reliable security alert delivery, retry handling, and delivery tracking.
+- Supported security monitoring through crawler and background job health checks.
+- Helped ensure alert persistence across backend restarts.
+
+**Technologies:** Python, Webhooks, HMAC-SHA256, Celery, Redis, SQLite.
+
+  Repository: Darktrace – Webhook Alerting Module
 
 ## 📖 Currently Learning
 
